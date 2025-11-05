@@ -1,0 +1,714 @@
+/* Variables de Color - Basadas en la invitación original */
+:root {
+    --navy-blue: #1e3a5f;
+    --gold: #d4a574;
+    --cream-white: #f9f7f4;
+    --light-gray: #b8b8b8;
+    --text-dark: #2c2c2c;
+    --star-gold: #f4d19b;
+}
+
+/* Reset y Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background: var(--cream-white);
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ==================== SECCIÓN HERO - INVITACIÓN ==================== */
+.hero {
+    min-height: 100vh;
+    background: var(--cream-white);
+    position: relative;
+    padding: 40px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Estrellas decorativas sobre la carta */
+.star-decoration {
+    position: absolute;
+    width: 20px;
+    height: auto;
+    opacity: 0.7;
+    z-index: 5;
+}
+
+.star-1 {
+    top: 8%;
+    left: 12%;
+    width: 18px;
+}
+
+.star-2 {
+    top: 15%;
+    right: 18%;
+    width: 22px;
+}
+
+.star-3 {
+    top: 35%;
+    left: 8%;
+    width: 16px;
+}
+
+.star-4 {
+    top: 38%;
+    right: 10%;
+    width: 20px;
+}
+
+.star-5 {
+    bottom: 30%;
+    left: 15%;
+    width: 15px;
+}
+
+.star-6 {
+    bottom: 25%;
+    right: 12%;
+    width: 18px;
+}
+
+.star-7 {
+    bottom: 12%;
+    left: 10%;
+    width: 22px;
+}
+
+.star-8 {
+    bottom: 8%;
+    right: 15%;
+    width: 17px;
+}
+
+/* Sombreros decorativos sobre la carta */
+.hat-decoration {
+    position: absolute;
+    width: 130px;
+    height: auto;
+    opacity: 0.95;
+    z-index: 10;
+}
+
+.hat-top-left {
+    top: -40px;
+    left: -30px;
+    transform: rotate(-15deg);
+}
+
+.hat-top-right {
+    top: -40px;
+    right: -30px;
+    transform: rotate(15deg) scaleX(-1);
+}
+
+.hat-bottom-left {
+    bottom: -40px;
+    left: -30px;
+    transform: rotate(5deg);
+}
+
+.hat-bottom-right {
+    bottom: -40px;
+    right: -30px;
+    transform: rotate(-5deg) scaleX(-1);
+}
+
+/* Estrellas decorativas */
+.stars-decoration {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.stars-decoration::before,
+.stars-decoration::after {
+    content: '★';
+    position: absolute;
+    color: var(--star-gold);
+    font-size: 20px;
+    animation: twinkle 3s infinite;
+}
+
+.stars-decoration::before {
+    top: 15%;
+    left: 15%;
+}
+
+.stars-decoration::after {
+    top: 25%;
+    right: 20%;
+    animation-delay: 1s;
+}
+
+/* Tarjeta de invitación */
+.invitation-card {
+    background: white;
+    border-radius: 0;
+    padding: 50px 40px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    margin: 0 auto;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    overflow: visible;
+}
+
+/* Logo de la Universidad */
+.university-logo {
+    margin-bottom: 40px;
+    opacity: 0.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-img {
+    max-width: 250px;
+    width: 100%;
+    height: auto;
+    filter: grayscale(30%);
+}
+
+/* Título principal */
+.main-title {
+    margin-bottom: 30px;
+}
+
+.title-part1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--navy-blue);
+    letter-spacing: 8px;
+    margin-bottom: 10px;
+    line-height: 1;
+}
+
+.title-part2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 4.5rem;
+    color: var(--gold);
+    font-weight: 400;
+    margin-bottom: 20px;
+    line-height: 1;
+}
+
+/* Divisor decorativo */
+.divider {
+    width: 200px;
+    height: 2px;
+    background: var(--navy-blue);
+    margin: 20px auto;
+    position: relative;
+}
+
+.divider::before {
+    content: '◇';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    color: var(--navy-blue);
+    font-size: 12px;
+    padding: 0 10px;
+}
+
+/* Nombre del graduado */
+.graduate-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: var(--navy-blue);
+    letter-spacing: 4px;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+/* Título/Carrera */
+.degree {
+    font-family: 'Comfortaa', cursive;
+    font-size: 1.4rem;
+    color: var(--navy-blue);
+    font-weight: 400;
+    margin: 30px 0;
+    line-height: 1.5;
+}
+
+/* Información del evento */
+.event-info {
+    margin: 30px 0;
+}
+
+.event-date-time,
+.event-location {
+    font-family: 'Comfortaa', cursive;
+    font-size: 1.15rem;
+    color: var(--navy-blue);
+    font-weight: 400;
+    margin: 10px 0;
+}
+
+/* Mensaje de invitación */
+.invitation-message {
+    font-family: 'Comfortaa', cursive;
+    font-size: 1.1rem;
+    color: var(--navy-blue);
+    line-height: 1.6;
+    margin-top: 30px;
+    font-weight: 400;
+}
+
+/* ==================== SECCIÓN CONTADOR ==================== */
+.countdown {
+    background: white;
+    padding: 60px 0;
+    border-top: 1px solid #e0e0e0;
+}
+
+.countdown h2 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: var(--navy-blue);
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.event-date {
+    text-align: center;
+    font-family: 'Lato', sans-serif;
+    font-size: 1.1rem;
+    color: var(--navy-blue);
+    margin-bottom: 40px;
+    font-weight: 400;
+}
+
+#event-date-display {
+    font-weight: 700;
+    color: var(--gold);
+}
+
+.countdown-timer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.time-box {
+    background: linear-gradient(135deg, var(--navy-blue), #2d4a6f);
+    padding: 20px 10px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.time-box:hover {
+    transform: translateY(-5px);
+}
+
+.time-value {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 5px;
+}
+
+.time-label {
+    display: block;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.75rem;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ==================== SECCIÓN VENUE ==================== */
+.venue {
+    background: var(--cream-white);
+    padding: 60px 0;
+    color: var(--navy-blue);
+}
+
+.venue h2 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: var(--navy-blue);
+    font-weight: 700;
+}
+
+.venue-details {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 50px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.detail-item {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.detail-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.detail-item .icon {
+    font-size: 2.5rem;
+    min-width: 60px;
+    text-align: center;
+}
+
+.detail-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+    color: var(--gold);
+    font-weight: 700;
+}
+
+.detail-content p {
+    font-family: 'Lato', sans-serif;
+    font-size: 1.1rem;
+    color: var(--navy-blue);
+}
+
+.map-button {
+    display: block;
+    background: var(--navy-blue);
+    color: white;
+    text-decoration: none;
+    padding: 18px 40px;
+    border-radius: 50px;
+    font-family: 'Lato', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-align: center;
+    max-width: 450px;
+    margin: 0 auto;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(30, 58, 95, 0.3);
+}
+
+.map-button:hover {
+    background: var(--gold);
+    color: var(--navy-blue);
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(212, 165, 116, 0.4);
+}
+
+/* ==================== FOOTER ==================== */
+footer {
+    background: var(--navy-blue);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer p {
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.8rem;
+    font-weight: 400;
+}
+
+/* ==================== ANIMACIONES ==================== */
+@keyframes twinkle {
+    0%, 100% {
+        opacity: 0.3;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+/* ==================== MEDIA QUERIES ==================== */
+
+/* Tablets */
+@media (min-width: 768px) {
+    .hat-decoration {
+        width: 150px;
+    }
+
+    .hat-top-left {
+        top: -50px;
+        left: -40px;
+    }
+
+    .hat-top-right {
+        top: -50px;
+        right: -40px;
+    }
+
+    .hat-bottom-left {
+        bottom: -50px;
+        left: -40px;
+    }
+
+    .hat-bottom-right {
+        bottom: -50px;
+        right: -40px;
+    }
+
+    .invitation-card {
+        padding: 70px 60px;
+    }
+
+    .logo-img {
+        max-width: 280px;
+    }
+
+    .title-part1 {
+        font-size: 3.5rem;
+        letter-spacing: 12px;
+    }
+
+    .title-part2 {
+        font-size: 5.5rem;
+    }
+
+    .graduate-name {
+        font-size: 2.8rem;
+        letter-spacing: 6px;
+    }
+
+    .degree {
+        font-size: 1.6rem;
+    }
+
+    .countdown-timer {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+        max-width: 900px;
+        padding: 0;
+    }
+
+    .time-box {
+        padding: 30px 20px;
+    }
+
+    .time-value {
+        font-size: 2.8rem;
+    }
+
+    .time-label {
+        font-size: 0.9rem;
+        letter-spacing: 2px;
+    }
+
+    .venue-details {
+        flex-direction: row;
+        justify-content: center;
+        max-width: 100%;
+    }
+
+    .detail-item {
+        flex-direction: column;
+        text-align: center;
+        flex: 1;
+        max-width: 250px;
+    }
+}
+
+/* Desktop grande */
+@media (min-width: 1024px) {
+    .hat-decoration {
+        width: 170px;
+    }
+
+    .hat-top-left {
+        top: -60px;
+        left: -50px;
+    }
+
+    .hat-top-right {
+        top: -60px;
+        right: -50px;
+    }
+
+    .hat-bottom-left {
+        bottom: -60px;
+        left: -50px;
+    }
+
+    .hat-bottom-right {
+        bottom: -60px;
+        right: -50px;
+    }
+
+    .invitation-card {
+        padding: 80px 80px;
+    }
+
+    .logo-img {
+        max-width: 320px;
+    }
+
+    .title-part1 {
+        font-size: 4rem;
+        letter-spacing: 15px;
+    }
+
+    .title-part2 {
+        font-size: 6.5rem;
+    }
+
+    .graduate-name {
+        font-size: 3.2rem;
+    }
+
+    .time-value {
+        font-size: 3.5rem;
+    }
+}
+
+/* Móviles pequeños */
+@media (max-width: 480px) {
+    .hat-decoration {
+        width: 90px;
+    }
+
+    .hat-top-left {
+        top: -30px;
+        left: -20px;
+    }
+
+    .hat-top-right {
+        top: -30px;
+        right: -20px;
+    }
+
+    .hat-bottom-left {
+        bottom: -30px;
+        left: -20px;
+    }
+
+    .hat-bottom-right {
+        bottom: -30px;
+        right: -20px;
+    }
+
+    .invitation-card {
+        padding: 40px 25px;
+    }
+
+    .logo-img {
+        max-width: 180px;
+    }
+
+    .title-part1 {
+        font-size: 2rem;
+        letter-spacing: 4px;
+    }
+
+    .title-part2 {
+        font-size: 3rem;
+    }
+
+    .graduate-name {
+        font-size: 1.5rem;
+        letter-spacing: 2px;
+    }
+
+    .degree {
+        font-size: 1.1rem;
+    }
+
+    .event-date-time,
+    .event-location {
+        font-size: 1rem;
+    }
+
+    .invitation-message {
+        font-size: 1rem;
+    }
+
+    .countdown h2,
+    .venue h2 {
+        font-size: 1.8rem;
+    }
+
+    .countdown-timer {
+        gap: 10px;
+        padding: 0 5px;
+    }
+
+    .time-value {
+        font-size: 1.6rem;
+    }
+
+    .time-label {
+        font-size: 0.65rem;
+        letter-spacing: 0.5px;
+    }
+
+    .time-box {
+        padding: 15px 8px;
+        border-radius: 10px;
+    }
+}
+
+/* Agregar más estrellas con pseudo-elementos adicionales en el body */
+body::before,
+body::after {
+    content: '★';
+    position: fixed;
+    color: var(--star-gold);
+    font-size: 15px;
+    z-index: 0;
+    animation: twinkle 2.5s infinite;
+}
+
+body::before {
+    top: 30%;
+    left: 10%;
+}
+
+body::after {
+    top: 60%;
+    right: 15%;
+    animation-delay: 2s;
+}

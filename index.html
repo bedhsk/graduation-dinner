@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación - Cena de Graduación</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Great+Vibes&family=Lato:wght@300;400;700&family=Comfortaa:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sección Principal de Invitación -->
+    <section class="hero">
+        <!-- Estrellas decorativas -->
+        <div class="stars-decoration"></div>
+
+        <div class="container">
+            <div class="invitation-card">
+                <!-- Sombreros decorativos sobre la carta -->
+                <img src="img/graduation-hat.svg" class="hat-decoration hat-top-left" alt="Sombrero de graduación">
+                <img src="img/graduation-hat.svg" class="hat-decoration hat-top-right" alt="Sombrero de graduación">
+                <img src="img/graduation-hat.svg" class="hat-decoration hat-bottom-left" alt="Sombrero de graduación">
+                <img src="img/graduation-hat.svg" class="hat-decoration hat-bottom-right" alt="Sombrero de graduación">
+
+                <!-- Estrellas decorativas sobre la carta -->
+                <img src="img/star.svg" class="star-decoration star-1" alt="Estrella">
+                <img src="img/star.svg" class="star-decoration star-2" alt="Estrella">
+                <img src="img/star.svg" class="star-decoration star-3" alt="Estrella">
+                <img src="img/star.svg" class="star-decoration star-4" alt="Estrella">
+                <img src="img/star.svg" class="star-decoration star-5" alt="Estrella">
+                <img src="img/star.svg" class="star-decoration star-6" alt="Estrella">
+                <img src="img/star.svg" class="star-decoration star-7" alt="Estrella">
+                <img src="img/star.svg" class="star-decoration star-8" alt="Estrella">
+
+                <div class="university-logo">
+                    <img src="img/url-logo.png" alt="Universidad Rafael Landívar" class="logo-img">
+                </div>
+
+                <div class="main-title">
+                    <h1 class="title-part1">CENA DE</h1>
+                    <h2 class="title-part2">Graduación</h2>
+                    <div class="divider"></div>
+                </div>
+
+                <h3 class="graduate-name">BRIAN EDUARDO<br>BATZ ENRÍQUEZ</h3>
+                <div class="divider"></div>
+
+                <p class="degree">Ingeniero en Informática y Sistemas</p>
+
+                <div class="event-info">
+                    <p class="event-date-time">Jueves 20 de Noviembre | 18:30 Horas</p>
+                    <p class="event-location">Hotel Pensión Bonifaz</p>
+                </div>
+
+                <p class="invitation-message">
+                    Tu presencia hará este<br>
+                    momento aún más<br>
+                    inolvidable
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contador Regresivo -->
+    <section class="countdown">
+        <div class="container">
+            <h2>Cuenta Regresiva</h2>
+            <p class="event-date">Fecha del Evento: <span id="event-date-display"></span></p>
+            <div class="countdown-timer">
+                <div class="time-box">
+                    <span class="time-value" id="days">0</span>
+                    <span class="time-label">Días</span>
+                </div>
+                <div class="time-box">
+                    <span class="time-value" id="hours">0</span>
+                    <span class="time-label">Horas</span>
+                </div>
+                <div class="time-box">
+                    <span class="time-value" id="minutes">0</span>
+                    <span class="time-label">Minutos</span>
+                </div>
+                <div class="time-box">
+                    <span class="time-value" id="seconds">0</span>
+                    <span class="time-label">Segundos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Hora y Lugar -->
+    <section class="venue">
+        <div class="container">
+            <h2>Hora y Lugar</h2>
+            <div class="venue-details">
+                <div class="detail-item">
+                    <span class="icon">📅</span>
+                    <div class="detail-content">
+                        <h3>Fecha</h3>
+                        <p id="venue-date"></p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <span class="icon">🕐</span>
+                    <div class="detail-content">
+                        <h3>Hora</h3>
+                        <p id="venue-time">19:00 hrs</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <span class="icon">📍</span>
+                    <div class="detail-content">
+                        <h3>Lugar</h3>
+                        <p>Hotel Pensión Bonifaz</p>
+                    </div>
+                </div>
+            </div>
+            <a href="https://maps.app.goo.gl/oHxrqaVg1qP3bJvaA"
+               target="_blank"
+               class="map-button">
+               📍 Ver Ubicación en Google Maps
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>¡Espero contar con tu presencia!</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
